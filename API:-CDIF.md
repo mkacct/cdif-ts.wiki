@@ -1,4 +1,4 @@
-[[API|Home#API reference]] › [["@mkacct/cdif"|API: Main]] › **CDIF**
+[[API|Home#API reference]] › [["@mkacct/cdif"|API: Main]] › CDIF
 
 ```typescript
 class CDIF
@@ -12,7 +12,7 @@ The `CDIF` class contains all of this library's main functionality, both for par
 public constructor(options?: CDIFOptions)
 ```
 
-_TODO_
+Creates an instance of the cDIF parser/serializer. You can pass a `CDIFOptions` object (see [["Configuration"|Configuration]] for details) to customize its behavior.
 
 **Parameters**:
 
@@ -27,10 +27,12 @@ _TODO_
 ### `Symbol`
 
 ```typescript
-public static readonly Symbol
+public static readonly Symbol: {...} // see below
 ```
 
-_TODO_
+An object containing "protocol" symbols used by the cDIF API, comparable to JavaScript's built-in "[well-known Symbols](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol#static_properties)". These symbols are as follows:
+
+* `CDIF.Symbol.preprocess` – Key denoting a method that will be called as a serializer preprocessor function for an object when using `usePreprocessMethods()`. (_Note:_ The serializer does not look for this method by default. This symbol is only meaningful when using `usePreprocessMethods()`. See [[that preprocessor's own documentation|API: Preprocessors#usePreprocessMethods]] for more information.)
 
 ### `OMIT_PROPERTY`
 
@@ -38,7 +40,7 @@ _TODO_
 public static readonly OMIT_PROPERTY: unique symbol
 ```
 
-_TODO_
+When returned from a postprocessor or preprocessor function, denotes that the property should be omitted. (See [["Configuration"|Configuration]] for more information.)
 
 ### `getCdifVersion()`
 
@@ -46,7 +48,7 @@ _TODO_
 public static getCdifVersion(cdifText: string): number | undefined
 ```
 
-_TODO_
+Determines the major version of cDIF declared by a cDIF file. This method can be used before instantiating a `CDIF` object, and may be useful if you're parsing a cDIF file of unknown version.
 
 **Parameters**:
 
@@ -68,7 +70,7 @@ _TODO_
 public parse(cdifText: string): unknown
 ```
 
-_TODO_
+Converts a cDIF string to a JavaScript value. The cDIF string may (or may not) include `#` directives and other file format elements.
 
 **Parameters**:
 
@@ -94,7 +96,7 @@ _TODO_
 public serialize(value: unknown): string
 ```
 
-_TODO_
+Converts a JavaScript value to a cDIF data string. It will not contain the `# cDIF` directive or any other file format elements.
 
 **Parameters**:
 
@@ -119,7 +121,7 @@ _TODO_
 public serializeFile(value: unknown, options?: FileOptions): string
 ```
 
-_TODO_
+Converts a JavaScript value to a cDIF file string (suitable for writing to a file). It may contain various file format elements (such as the `# cDIF` directive) depending on a provided `FileOptions` object (see [["Configuration (file formatter)"]] for details). (_Note_: If `options` is not set, the behavior is equivalent to that of `serialize()`.)
 
 **Parameters**:
 
@@ -146,7 +148,7 @@ _TODO_
 public createPrimitiveValue(cdifText: string): CDIFPrimitiveValue
 ```
 
-_TODO_
+Creates a `CDIFPrimitiveValue` instance for the primitive value represented by the provided cDIF text. (See [[that class's documentation]] for more information.)
 
 **Parameters**:
 

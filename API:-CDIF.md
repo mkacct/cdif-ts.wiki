@@ -1,4 +1,4 @@
-[[API|Home#API reference]] › [["@mkacct/cdif"|API: Main]] › CDIF
+[[API|Home#API reference]] › [["@mkacct/cdif"|API: Main]] › **CDIF**
 
 ```typescript
 class CDIF

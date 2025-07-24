@@ -148,7 +148,7 @@ Converts a JavaScript value to a cDIF file string (suitable for writing to a fil
 public createPrimitiveValue(cdifText: string): CDIFPrimitiveValue
 ```
 
-Creates a `CDIFPrimitiveValue` instance for the primitive value represented by the provided cDIF text. (See [[that class's documentation]] for more information.)
+Creates a `CDIFPrimitiveValue` instance for the primitive value represented by the provided cDIF text. (See [[that class's documentation|API: CDIFPrimitiveValue]] for more information.)
 
 **Parameters**:
 

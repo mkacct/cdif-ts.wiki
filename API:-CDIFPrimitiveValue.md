@@ -14,7 +14,7 @@ A `CDIFPrimitiveValue` object represents an encoded cDIF primitive value. When u
 public readonly cdifVersion: number
 ```
 
-_TODO_
+The major version of cDIF used by the `CDIF` instance that created this `CDIFPrimitiveValue`. (A `CDIFPrimitiveValue` can only be serialized by the same `CDIF` instance that created it.)
 
 ## `cdifText`
 
@@ -22,4 +22,4 @@ _TODO_
 public readonly cdifText: string
 ```
 
-_TODO_
+The cDIF text representation of the primitive value.

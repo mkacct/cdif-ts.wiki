@@ -1,4 +1,4 @@
-[[API|Home#API reference]] › [["@mkacct/cdif"|API: Main]] › CDIFPrimitiveValue
+[[API|Home#API reference]] › [["@mkacct/cdif"|API: Main]] › **CDIFPrimitiveValue**
 
 ```typescript
 class CDIFPrimitiveValue

@@ -9,7 +9,7 @@ The `CDIF` class contains all of this library's main functionality, both for par
 ## Constructor
 
 ```typescript
-public constructor(options?: CDIFOptions): {...}
+public constructor(options?: CDIFOptions)
 ```
 
 Creates an instance of the cDIF parser/serializer. You can pass a `CDIFOptions` object (see [["Configuration"|Configuration]] for details) to customize its behavior.
@@ -27,7 +27,7 @@ Creates an instance of the cDIF parser/serializer. You can pass a `CDIFOptions` 
 ### `Symbol`
 
 ```typescript
-public static readonly Symbol
+public static readonly Symbol: {...}
 ```
 
 An object containing "protocol" symbols used by the cDIF API, comparable to JavaScript's built-in ["well-known Symbols"](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol#static_properties). These symbols are as follows:

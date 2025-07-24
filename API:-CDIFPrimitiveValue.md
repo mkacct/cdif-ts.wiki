@@ -8,7 +8,7 @@ A `CDIFPrimitiveValue` object represents an encoded cDIF primitive value. When u
 
 ## Instance
 
-## `cdifVersion`
+### `cdifVersion`
 
 ```typescript
 public readonly cdifVersion: number
@@ -16,7 +16,7 @@ public readonly cdifVersion: number
 
 The major version of cDIF used by the `CDIF` instance that created this `CDIFPrimitiveValue`. (A `CDIFPrimitiveValue` can only be serialized by the same `CDIF` instance that created it.)
 
-## `cdifText`
+### `cdifText`
 
 ```typescript
 public readonly cdifText: string

@@ -1,4 +1,4 @@
-[[API|Home#API reference]] › "@mkacct/cdif"
+[[API|Home#API reference]] › **"@mkacct/cdif"**
 
 ## `CDIF` (_default export_)
 

@@ -1,16 +1,24 @@
 [[API|Home#API reference]] › @mkacct/cdif
 
-## Class `CDIF` (_default export_)
+## `CDIF` (_default export_)
 
-_TODO_
+```typescript
+class CDIF
+```
 
-[[View details|API: CDIF]]
+_[[View details|API: CDIF]]_
 
-## Class `CDIFPrimitiveValue`
+The `CDIF` class contains all of this library's main functionality, both for parsing and serializing cDIF data. Its behavior can be customized by providing a [[configuration object|Configuration]].
 
-_TODO_
+## `CDIFPrimitiveValue`
 
-[[View details|API: CDIFPrimitiveValue]]
+```typescript
+class CDIFPrimitiveValue
+```
+
+_[[View details|API: CDIFPrimitiveValue]]_
+
+A `CDIFPrimitiveValue` object represents an encoded cDIF primitive value. When used within a structure to be serialized, its cDIF text will be used as-is, and any preprocessors will be skipped. It is comparable to JavaScript's ["raw JSON"](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/rawJSON) objects.
 
 ## Error classes
 

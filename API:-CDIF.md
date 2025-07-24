@@ -30,7 +30,7 @@ Creates an instance of the cDIF parser/serializer. You can pass a `CDIFOptions` 
 public static readonly Symbol: {...} // see below
 ```
 
-An object containing "protocol" symbols used by the cDIF API, comparable to JavaScript's built-in "[well-known Symbols](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol#static_properties)". These symbols are as follows:
+An object containing "protocol" symbols used by the cDIF API, comparable to JavaScript's built-in ["well-known Symbols"](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol#static_properties). These symbols are as follows:
 
 * `CDIF.Symbol.preprocess` – Key denoting a method that will be called as a serializer preprocessor function for an object when using `usePreprocessMethods()`. (_Note:_ The serializer does not look for this method by default. This symbol is only meaningful when using `usePreprocessMethods()`. See [[that preprocessor's own documentation|API: Preprocessors#usePreprocessMethods]] for more information.)
 

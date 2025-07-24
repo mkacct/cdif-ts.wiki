@@ -9,7 +9,7 @@ The `CDIF` class contains all of this library's main functionality, both for par
 ## Constructor
 
 ```typescript
-public constructor(options?: CDIFOptions)
+public constructor(options?: CDIFOptions): {...}
 ```
 
 Creates an instance of the cDIF parser/serializer. You can pass a `CDIFOptions` object (see [["Configuration"|Configuration]] for details) to customize its behavior.

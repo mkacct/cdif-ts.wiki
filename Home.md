@@ -5,11 +5,11 @@ Check the [README](https://github.com/mkacct/cdif-ts#readme) for installation an
 ## Guides
 
 * [[Configuration]] – Description of available configuration options when constructing the CDIF object
-    * [[File formatter configuration|Configuration (file formatter)]] – Description of available configuration options when serializing to a file string
+* [[File formatter configuration|Configuration (file formatter)]] – Description of available configuration options when serializing to a file string
 * [[Postprocessors and preprocessors]] – Advanced configuration of parsing (postprocessors) and serialization (preprocessors)
 
 ## API reference
 
 * [[Main|API: main]] – `"@mkacct/cdif"`: The package's main module, containing all of its expected features
-    * [[Postprocessors|API: postprocessors]] – `"@mkacct/cdif/postprocessors"`: Included parser postprocessors for convenient configuration
-    * [[Preprocessors|API: preprocessors]] – `"@mkacct/cdif/preprocessors"`: Included serializer preprocessors for convenient configuration
+* [[Postprocessors|API: postprocessors]] – `"@mkacct/cdif/postprocessors"`: Included parser postprocessors for convenient advanced configuration
+* [[Preprocessors|API: preprocessors]] – `"@mkacct/cdif/preprocessors"`: Included serializer preprocessors for convenient advanced configuration

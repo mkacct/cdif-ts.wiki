@@ -34,7 +34,7 @@ If `true`, integer values will be parsed as `bigint` to preserve precision of la
 postprocessors?: ReadonlyArray<ParserPostprocessorFunction>;
 ```
 
-Array of postprocessor functions, in order of precedence. Postprocessor functions are called for each value after parsing. They can be used to customize the behavior of the parser (ex. to instantiate objects of the appropriate class). See [["Postprocessors and preprocessors"|Postprocessors and preprocessors]] for more information.
+Array of postprocessor functions, in order of precedence. Postprocessor functions are called for each value after parsing. They can be used to customize the behavior of the parser (ex. to instantiate objects of the appropriate class). See the documentation on [[postprocessors|Postprocessors and preprocessors#Postprocessors]] for more information.
 
 **Default value**: `[]`
 
@@ -109,6 +109,6 @@ Whether a separator should be added after the last entry in an object or collect
 preprocessors?: ReadonlyArray<SerializerPreprocessorFunction>;
 ```
 
-Array of preprocessor functions, in order of precedence. Preprocessor functions are called for each value before serialization. They can be used to customize the behavior of the serializer (ex. to add type names to values). See [["Postprocessors and preprocessors"|Postprocessors and preprocessors]] for more information.
+Array of preprocessor functions, in order of precedence. Preprocessor functions are called for each value before serialization. They can be used to customize the behavior of the serializer (ex. to add type names to values). See the documentation on [[preprocessors|Postprocessors and preprocessors#preprocessors]] for more information.
 
 **Default value**: `[]`

@@ -8,8 +8,8 @@
 
 ### [[API reference|Home#API reference]]
 
-* [[Main|API: Main]] ("@mkacct/cdif")
+* [[Main|API: Main]]
     * [[CDIF|API: CDIF]]
     * [[CDIFPrimitiveValue|API: CDIFPrimitiveValue]]
-* [[Postprocessors|API: Postprocessors]] ("@mkacct/cdif/postprocessors")
-* [[Preprocessors|API: Preprocessors]] ("@mkacct/cdif/preprocessors")
+* [[Postprocessors|API: Postprocessors]]
+* [[Preprocessors|API: Preprocessors]]

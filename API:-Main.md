@@ -1,5 +1,7 @@
 [[API|Home#API reference]] › **"@mkacct/cdif"**
 
+`"@mkacct/cdif"` is the package's main module, containing all of its expected featues.
+
 ## `CDIF` (_default export_)
 
 ```typescript

@@ -10,6 +10,6 @@ Check the [README](https://github.com/mkacct/cdif-ts#readme) for installation an
 
 ## API reference
 
-* [[Main|API: main]] – `"@mkacct/cdif"`: The package's main module, containing all of the expected features
+* [[Main|API: main]] – `"@mkacct/cdif"`: The package's main module, containing all of its expected features
 * [[Postprocessors|API: postprocessors]] – `"@mkacct/cdif/postprocessors"`: Included parser postprocessor functions for convenient configuration
 * [[Preprocessors|API: preprocessors]] – `"@mkacct/cdif/preprocessors"`: Included serializer preprocessor functions for convenient configuration

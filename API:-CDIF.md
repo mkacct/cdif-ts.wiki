@@ -132,7 +132,7 @@ public serializeFile(
 ): string
 ```
 
-Converts a JavaScript value to a cDIF file string (suitable for writing to a file). It may contain various file format elements (such as the `# cDIF` directive) depending on a provided `FileOptions` object (see [["Configuration (file formatter)"]] for details). (_Note:_ If `options` is not set, the behavior is equivalent to that of `serialize()`.)
+Converts a JavaScript value to a cDIF file string (suitable for writing to a file). It may contain various file format elements (such as the `# cDIF` directive) depending on a provided `FileOptions` object (see [["Configuration (file formatter)"|Configuration (file formatter)]] for details). (_Note:_ If `options` is not set, the behavior is equivalent to that of `serialize()`.)
 
 **Parameters**:
 

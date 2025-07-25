@@ -9,7 +9,9 @@ The `CDIF` class contains all of this library's main functionality, both for par
 ## Constructor
 
 ```typescript
-public constructor(options?: CDIFOptions)
+public constructor(
+    options?: CDIFOptions
+)
 ```
 
 Creates an instance of the cDIF parser/serializer. You can pass a `CDIFOptions` object (see [["Configuration"|Configuration]] for details) to customize its behavior.
@@ -45,7 +47,9 @@ When returned from a postprocessor or preprocessor function, denotes that the pr
 ### `getCdifVersion()`
 
 ```typescript
-public static getCdifVersion(cdifText: string): number | undefined
+public static getCdifVersion(
+    cdifText: string
+): number | undefined
 ```
 
 Determines the major version of cDIF declared by a cDIF file. This method can be used before instantiating a `CDIF` object, and may be useful if you're parsing a cDIF file of unknown version.
@@ -67,7 +71,9 @@ Determines the major version of cDIF declared by a cDIF file. This method can be
 ### `parse()`
 
 ```typescript
-public parse(cdifText: string): unknown
+public parse(
+    cdifText: string
+): unknown
 ```
 
 Converts a cDIF string to a JavaScript value. The cDIF string may (or may not) include `#` directives and other file format elements.
@@ -93,7 +99,9 @@ Converts a cDIF string to a JavaScript value. The cDIF string may (or may not) i
 ### `serialize()`
 
 ```typescript
-public serialize(value: unknown): string
+public serialize(
+    value: unknown
+): string
 ```
 
 Converts a JavaScript value to a cDIF data string. It will not contain the `# cDIF` directive or any other file format elements.
@@ -118,7 +126,10 @@ Converts a JavaScript value to a cDIF data string. It will not contain the `# cD
 ### `serializeFile()`
 
 ```typescript
-public serializeFile(value: unknown, options?: FileOptions): string
+public serializeFile(
+    value: unknown,
+    options?: FileOptions
+): string
 ```
 
 Converts a JavaScript value to a cDIF file string (suitable for writing to a file). It may contain various file format elements (such as the `# cDIF` directive) depending on a provided `FileOptions` object (see [["Configuration (file formatter)"]] for details). (_Note_: If `options` is not set, the behavior is equivalent to that of `serialize()`.)
@@ -145,7 +156,9 @@ Converts a JavaScript value to a cDIF file string (suitable for writing to a fil
 ### `createPrimitiveValue()`
 
 ```typescript
-public createPrimitiveValue(cdifText: string): CDIFPrimitiveValue
+public createPrimitiveValue(
+    cdifText: string
+): CDIFPrimitiveValue
 ```
 
 Creates a `CDIFPrimitiveValue` instance for the primitive value represented by the provided cDIF text. (See [[that class's documentation|API: CDIFPrimitiveValue]] for more information.)

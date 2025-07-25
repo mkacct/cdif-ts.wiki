@@ -42,7 +42,7 @@ An object containing "protocol" symbols used by the cDIF API, comparable to Java
 public static readonly OMIT_PROPERTY: unique symbol
 ```
 
-When returned from a postprocessor or preprocessor function, denotes that the property should be omitted. (See [["Configuration"|Configuration]] for more information.)
+When returned from a postprocessor or preprocessor function, denotes that the property should be omitted. (See [["Postprocessors and preprocessors"|Postprocessors and preprocessors]] for more information.)
 
 ### `getCdifVersion()`
 

@@ -1,6 +1,6 @@
 [[API|Home#API reference]] › **"@mkacct/cdif/preprocessors"**
 
-`"@mkacct/cdif/preprocessors"` contains included serializer preprocessors to make advanced configuration of the serializer more convenient. Note that the exported functions are not preprocessors functions themselves; rather, they return preprocessors functions. (See [["Configuration"|Configuration]] for information on the use of preprocessors.)
+`"@mkacct/cdif/preprocessors"` contains included serializer preprocessors to make advanced configuration of the serializer more convenient. Note that the exported functions are not preprocessors functions themselves; rather, they return preprocessors functions. (See [["Postprocessors and preprocessors"|Postprocessors and preprocessors]] for information on the use of preprocessors.)
 
 ## `filterObjectProperties()`
 
@@ -65,7 +65,7 @@ function usePreprocessMethods(): SerializerPreprocessorFunction
 
 Returns a preprocessor that delegates to the `[CDIF.Symbol.preprocess]` method of an object if it exists. (If not, it returns void, continuing to the next preprocessor as usual.) This allows preprocessors to be defined on objects themselves for better cohesion.
 
-This preprocessor takes effect when the value being preprocessed is an object with a symbol-keyed property `[CDIF.Symbol.preprocess]` (see the documentation on [[CDIF.Symbol|API: CDIF#Symbol]] for details on symbols such as this one). The value of this property must be a valid preprocessor function (not a function that returns one; see [["Configuration"|Configuration]] for details on `SerializerPreprocessorFunction`). If so, the value of `[CDIF.Symbol.preprocess]` will be called as a preprocessor at this time.
+This preprocessor takes effect when the value being preprocessed is an object with a symbol-keyed property `[CDIF.Symbol.preprocess]` (see the documentation on [[CDIF.Symbol|API: CDIF#Symbol]] for details on symbols such as this one). The value of this property must be a valid preprocessor function (not a function that returns one; see [["Postprocessors and preprocessors"|Postprocessors and preprocessors]] for details on `SerializerPreprocessorFunction`). If so, the value of `[CDIF.Symbol.preprocess]` will be called as a preprocessor at this time.
 
 **Returns**:
 

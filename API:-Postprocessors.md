@@ -1,6 +1,6 @@
 [[API|Home#API reference]] › **"@mkacct/cdif/postprocessors"**
 
-`"@mkacct/cdif/postprocessors"` contains included parser postprocessors to make advanced configuration of the parser more convenient. Note that the exported functions are not postprocessor functions themselves; rather, they return postprocessor functions. (See [["Configuration"|Configuration]] for information on the use of postprocessors.)
+`"@mkacct/cdif/postprocessors"` contains included parser postprocessors to make advanced configuration of the parser more convenient. Note that the exported functions are not postprocessor functions themselves; rather, they return postprocessor functions. (See [["Postprocessors and preprocessors"|Postprocessors and preprocessors]] for more information.)
 
 ## `postprocessType()`
 

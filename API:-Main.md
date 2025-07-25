@@ -8,7 +8,7 @@
 class CDIF
 ```
 
-_[[View details|API: CDIF]]_
+_[[View details: CDIF|API: CDIF]]_
 
 The `CDIF` class contains all of this library's main functionality, both for parsing and serializing cDIF data. Its behavior can be customized by providing a [[configuration object|Configuration]].
 
@@ -18,7 +18,7 @@ The `CDIF` class contains all of this library's main functionality, both for par
 class CDIFPrimitiveValue
 ```
 
-_[[View details|API: CDIFPrimitiveValue]]_
+_[[View details: CDIFPrimitiveValue|API: CDIFPrimitiveValue]]_
 
 A `CDIFPrimitiveValue` object represents an encoded cDIF primitive value. When used within a structure to be serialized, its cDIF text will be used as-is, and any preprocessors will be skipped. It is comparable to JavaScript's ["raw JSON"](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/rawJSON) objects.
 

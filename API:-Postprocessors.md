@@ -13,7 +13,7 @@ function postprocessType(
 
 Returns a postprocessor that applies the given postprocessor function (`fn`) if the parsed value has the given type name (`type`). (Otherwise it returns void, continuing to the next postprocessor as usual.)
 
-(_Note_: `fn`'s declared type is more specific than `ParserPostprocessorFunction` to ensure TypeScript's automatic type narrowing behaves as expected, but it is more meaningfully described simply as `ParserPostprocessorFunction`.)
+(_Note:_ `fn`'s declared type is more specific than `ParserPostprocessorFunction` to ensure TypeScript's automatic type narrowing behaves as expected, but it is more meaningfully described simply as `ParserPostprocessorFunction`.)
 
 **Parameters**:
 

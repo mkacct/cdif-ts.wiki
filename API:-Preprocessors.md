@@ -1,6 +1,6 @@
 [[API|Home#API reference]] › **"@mkacct/cdif/preprocessors"**
 
-`"@mkacct/cdif/preprocessors"` contains included serializer preprocessors to make advanced configuration of the serializer more convenient. Note that the exported functions are not preprocessors functions themselves; rather, they return preprocessors functions. (See the documentation on [[preprocessors|Postprocessors and preprocessors#preprocessors]] for more information.)
+`"@mkacct/cdif/preprocessors"` contains included serializer preprocessors to make advanced configuration of the serializer more convenient. Note that the exported functions are not preprocessor functions themselves; rather, they return preprocessor functions. (See the documentation on [[preprocessors|Postprocessors and preprocessors#preprocessors]] for more information.)
 
 ## `filterObjectProperties()`
 

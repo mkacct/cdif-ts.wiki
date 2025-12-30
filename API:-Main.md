@@ -1,6 +1,6 @@
 [[API|Home#API reference]] › **"@mkacct/cdif"**
 
-`"@mkacct/cdif"` is the package's main module, containing all of its expected featues.
+`"@mkacct/cdif"` is the package's main module, containing all of its expected features.
 
 ## `CDIF` (_default export_)
 
@@ -10,7 +10,7 @@ class CDIF
 
 _[[View details: CDIF|API: CDIF]]_
 
-The `CDIF` class contains all of this library's main functionality, both for parsing and serializing cDIF data. Its behavior can be customized by providing a [[configuration object|Configuration]].
+The `CDIF` class contains all of this library's main functionality, both for parsing and serializing cDIF data.
 
 ## `CDIFPrimitiveValue`
 

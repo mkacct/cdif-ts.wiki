@@ -2,8 +2,10 @@
 
 ### [[Guides|Home#Guides]]
 
-* [[Configuration]]
-* [[File formatter configuration|Configuration (file formatter)]]
+* Configuration
+    * [[Parser|Configuration: Parser]]
+    * [[Serializer|Configuration: Serializer]]
+    * [[File formatter|Configuration: File formatter]]
 * [[Postprocessors and preprocessors]]
 
 ### [[API reference|Home#API reference]]

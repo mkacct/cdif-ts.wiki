@@ -4,25 +4,25 @@
 class CDIF
 ```
 
-The `CDIF` class contains all of this library's main functionality, both for parsing and serializing cDIF data. Its behavior can be customized by providing a [[configuration object|Configuration]].
+The `CDIF` class contains all of this library's main functionality, both for parsing and serializing cDIF data.
 
 ## Constructor
 
 ```typescript
 public constructor(
-    options?: CDIFOptions
+    cdifVersion?: number
 )
 ```
 
-Creates an instance of the cDIF parser/serializer. You can pass a `CDIFOptions` object (see [["Configuration"|Configuration]] for details) to customize its behavior.
+Creates an instance of the cDIF parser/serializer. The one optional argument is the major version of the cDIF specification by which the instance should abide. (If it is omitted, the latest version will be assumed.)
 
 **Parameters**:
 
-* `options`: `CDIFOptions` (_Optional_) – customize the behavior of the parser and/or serializer
+* `cdifVersion`: `number` (_Optional_) – integer major version of cDIF to use (defaults to latest)
 
 **Throws**:
 
-* `Error` – if `options` is invalid
+* `RangeError` – if `cdifVersion` is invalid
 
 ## Static
 
@@ -72,19 +72,21 @@ Determines the major version of cDIF declared by a cDIF file. This method can be
 
 ```typescript
 public parse(
-    cdifText: string
+    cdifText: string,
+    parserOptions?: CDIFParserOptions
 ): unknown
 ```
 
-Converts a cDIF string to a JavaScript value. The cDIF string may (or may not) include `#` directives and other file format elements.
+Converts a cDIF string to a JavaScript value. The cDIF string may (or may not) include `#` directives and other file format elements. You can pass a `CDIFParserOptions` object (see [["Configuration: Parser"|Configuration: Parser]] for details) to customize the parser behavior.
 
 **Parameters**:
 
 * `cdifText`: `string` – a valid cDIF string (read from a file or otherwise)
+* `parserOptions`: `CDIFParserOptions` (_Optional_) – customize the behavior of the parser
 
 **Returns**:
 
-* `string` – `cdifText` converted to a JS value (usually an object or array)
+* `unknown` – `cdifText` converted to a JS value (usually an object or array)
 
 **Throws**:
 
@@ -100,15 +102,17 @@ Converts a cDIF string to a JavaScript value. The cDIF string may (or may not) i
 
 ```typescript
 public serialize(
-    value: unknown
+    value: unknown,
+    serializerOptions?: CDIFSerializerOptions
 ): string
 ```
 
-Converts a JavaScript value to a cDIF data string. It will not contain the `# cDIF` directive or any other file format elements.
+Converts a JavaScript value to a cDIF data string. It will not contain the `# cDIF` directive or any other file format elements. You can pass a `CDIFSerializerOptions` object (see [["Configuration: Serializer"|Configuration: Serializer]] for details) to customize the serializer behavior.
 
 **Parameters**:
 
 * `value`: `unknown` – a JS value (usually an object or array) to be converted
+* `serializerOptions`: `CDIFSerializerOptions` (_Optional_) – customize the behavior of the serializer
 
 **Returns**:
 
@@ -128,16 +132,18 @@ Converts a JavaScript value to a cDIF data string. It will not contain the `# cD
 ```typescript
 public serializeFile(
     value: unknown,
-    options?: FileOptions
+    serializerOptions?: CDIFSerializerOptions
+    fileOptions?: CDIFFileOptions
 ): string
 ```
 
-Converts a JavaScript value to a cDIF file string (suitable for writing to a file). It may contain various file format elements (such as the `# cDIF` directive) depending on a provided `FileOptions` object (see [["Configuration (file formatter)"|Configuration (file formatter)]] for details). (_Note:_ If `options` is not set, the behavior is equivalent to that of `serialize()`.)
+Converts a JavaScript value to a cDIF file string (suitable for writing to a file). It may contain various file format elements (such as the `# cDIF` directive) depending on a provided `CDIFFileOptions` object (see [["Configuration: File formatter"|Configuration: File formatter]] for details). As with `CDIF.serialize()`, you can also pass a `CDIFSerializerOptions` object (see [["Configuration: Serializer"|Configuration: Serializer]] for details) to customize the serializer behavior.
 
 **Parameters**:
 
 * `value`: `unknown` – a JS value (usually an object or array) to be converted
-* `options`: `FileOptions` (_Optional_) – customize the behavior of the file formatter
+* `serializerOptions`: `CDIFSerializerOptions` (_Optional_) – customize the behavior of the serializer
+* `fileOptions`: `CDIFFileOptions` (_Optional_) – customize the behavior of the file formatter
 
 **Returns**:
 
@@ -145,7 +151,7 @@ Converts a JavaScript value to a cDIF file string (suitable for writing to a fil
 
 **Throws**:
 
-* `Error` – if `options` is invalid
+* `Error` – if `fileOptions` is invalid
 * `CDIFError` – if any value is a `CDIFPrimitiveValue` created with the wrong cDIF version
 * `CDIFError` – if a preprocessor function tries to omit the root value, or, in strict mode, a collection value
 * `CDIFSyntaxError` – if an object property name is not a valid cDIF name

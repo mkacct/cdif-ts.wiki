@@ -1,4 +1,4 @@
-You can pass a configuration object (`FileOptions`) to `CDIF.serializeFile()` to customize the behavior of the file formatter. Most values are optional, and will fall back to a default value if they are omitted or `undefined`. The available options in `FileOptions` are as follows:
+You can pass a configuration object (`CDIFFileOptions`) to `CDIF.serializeFile()` to customize the behavior of the file formatter. Most values are optional, and will fall back to a default value if they are omitted or `undefined`. The available options in `CDIFFileOptions` are as follows:
 
 ## `addHeader`
 

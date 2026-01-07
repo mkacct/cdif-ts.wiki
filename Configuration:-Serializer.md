@@ -23,9 +23,19 @@ Whether the serializer should operate in "strict mode." In general, strict mode 
 indent?: string | null;
 ```
 
-String to use to indent a level in the serialized cDIF text (ex. `"\t"` or `"    "`), or `null` to output as one line.
+String to use to indent a level in the serialized cDIF text (ex. `"\t"` or `"    "`), or `null` to output as one line. (If `minify` is `true`, this option will be ignored.)
 
 **Default value**: `null`
+
+## `minify`
+
+```typescript
+minify?: boolean;
+```
+
+Whether the output should be one line with no optional whitespace. (If `true`, the `indent` option will be ignored.)
+
+**Default value**: `false`
 
 ## `structureEntrySeparator`
 
